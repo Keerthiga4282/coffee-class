@@ -1,0 +1,186 @@
+/* ::::CSS Sequence (7 Steps):::: */
+/* Step1: parentContainer */
+/* Step2: component */
+/* Step3: componentContainer */
+/* Step4: row */
+/* Step5: column */
+/* Step6: subColumn */
+/* Step7: contentContainer */
+
+/* step-1 parent container */
+/* :::For Parent Container CSS Properties are given in the Default CSS file::: */
+/* header{
+    background-color: rgb(210, 174, 243);
+} */
+
+/* step-2:components */
+.contactIcon {
+    /* background-color: aqua; */
+ margin-top: 4rem;
+}
+
+/* Step3: componentContainer */
+.contactIconContainer {
+    max-width: 1200px;
+    /* Device Screen Size */
+    margin: auto;
+    /* Left and right Center */
+    /* background-color: rgb(23, 89, 212); */
+}
+
+/* Step4: row */
+.contactIconBodyone {
+    /* background-color: crimson; */
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding: 1rem 2rem;
+}
+
+/* Step5: column-1*/
+.contactIconBlockone {
+    /* background-color: chartreuse; */
+}
+
+/* Step6: subColumn */
+.contactIconBox {
+    width: 100%;
+    height: 100%;}
+    
+.contactIconCardHeader{
+    text-align: center;
+}
+
+.contactIconBox i {
+    width: 70px;
+    height: 70px;
+    background-color: #be9c79;
+    font-size: 4rem;
+    color: white;
+    padding: 1.3rem;
+    border-radius: 50%;
+    margin-bottom: 2rem;
+   
+}
+
+.contactIconBox h3 {
+    font-family: var(--ffPrimary);
+    font-size: 2rem;
+    color: #212529;
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 1rem 0rem;
+}
+.contactIconBox p{
+     font-family: var(--ffPrimary);
+    font-size: 2rem;
+    color: #212529;
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 1rem 0rem;
+}
+
+
+/* Step7:contentContainer */
+.contactIconBodytwo {
+    /* background-color: crimson; */
+  border-top: 2px solid black;
+  margin: 2rem 0rem 0rem;
+}
+.contacIconCardMain{
+text-align: center;
+}
+.contactIconBlocktwo {
+    /* background-color: rgb(176, 112, 250); */
+
+}
+
+/* Step6: subColumn*/
+.contactIconBox {
+    /* background-color: rgb(121, 250, 95); */
+
+}
+
+.contactIconHeader {}
+
+.contactIconBox i {}
+.contacIconCardMain{
+
+}
+
+.contactIconBox p {
+   
+}
+
+.contactIconBox p {
+}
+
+.contactIconMain {}
+
+.contactIconBlockthree {
+    /* background-color: rgb(176, 112, 250); */
+}
+
+/* Step6: subColumn*/
+.contactIconBox {}
+.contactIconHeader {}
+
+
+.contactIconBox i {
+    /* color: aqua; */
+}
+.contactIconCardMain{
+    
+}
+
+
+.contactIconBox p {}
+
+.contactIconBox p {}
+
+.contactIconBlockfour {
+    /* background-color: rgb(176, 112, 250); */
+}
+
+/* Step6: subColumn*/
+.contactIconBox {}
+.contactIconHeader {}
+
+.contactIconBox i {}
+.contacIconCardMain{
+    
+}
+
+.contactIconBox p {}
+
+.contactIconBox p {}
+
+.contactIconBodytwo {
+    border-top: 2px solid black;
+    margin: 2rem 0rem 0rem;
+}
+
+.contactIconBlockfive {
+    /* background-color: rgb(176, 112, 250); */
+}
+
+/* Step6: subColumn*/
+.contactIconBoxfive {
+    /* background-color: rgb(121, 250, 95); */
+}
+.contactIconCardMain{
+    text-align: center;
+}
+
+.contactIconBoxfive p {
+    font-family: var(--ffPrimary);
+    color: var(--darkColor);
+    font-size: 2rem;
+    margin-top: 2rem;
+    font-weight: 400;
+
+}
+
+.contactIconBoxfive span {
+    color: #be9c79;
+    
+}
