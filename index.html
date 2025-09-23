@@ -48,8 +48,14 @@
                             </figure>
                         </div>
                     </div>
-                    <div class="navBarBlocktwo"><!--5.column-->
-                        <div class="navBarBox"><!--6.subColumn-->
+                    <div class="navBarBlock">
+                        <div class="navBarBox">
+                        <label for="iconToggle" class="hamburgerIcon">
+                            <i class="fa-solid fa-bars"></i>
+                        </label>
+                        <input type="checkbox"id="iconToggle"><!--5.column-->
+                        
+                            <!--6.subColumn-->
                             <ul class="navLinks dflex">
                                 <li><a href="#">Home</a></li>
                                 <li><a href="#">About</a></li>
@@ -91,7 +97,7 @@
                         </div>
                     </div>
                     <div class="menuBlocktwo"><!--5.column-->
-                        <div class="menuBox dflex-col"><!--6.subColumn-->
+                        <div class="menuBox"><!--6.subColumn-->
                             <h2>A Cup Of Coffee Can Complete Your Day </h2>
                             <p>Lorem Ipsum Dolor, Sit Amet Consectetur Adipisicing Elit. Pariatur, Esse Corrupti.
                                 Incidunt Fuga Sit Numquam Est Consequatur Provident Ipsa Quidem! Lorem</p>
@@ -396,14 +402,34 @@
                 </div>
                 <div class="contactBodytwo grid-2"><!--4.row-->
                     <div class="contactBlocktwo"><!--5.column-->
-                        <div class="contactBox"><!--6.subColumn-->
+                        <div class="contactBoxtwo"><!--6.subColumn-->
                             <figure>
                                 <img src="./assets/images/contact-img (1).jpg" alt="contact-img (1)">
                             </figure>
                         </div>
                     </div>
                     <div class="contactBlockthree"><!--5.column-->
-                        <div class="contactBox"></div><!--6.subColumn-->
+                        <div class="contactBoxthree">
+                            <h3>Book A Table</h3>
+                            <form action="submit" method="post">
+                                <div class="formGroup">
+                                    <label for="name"></label>
+                                    <input type="text" id="name" name="username" placeholder="Enter Your Name">
+                                    </div>
+                                    <div class="formGroup">
+                                        <label for="number"></label>
+                                    <input type="number" id="number" name="phone number"  placeholder="Enter Your Number">
+                                    </div>
+                                     <div class="formGroup">
+                                        <label for="guest"></label>
+                                    <input type="number" id="guest" name="no of guests"  placeholder="How Many Guests">
+                                    </div>
+                                    <button type="submit">Send message
+
+                                    </button>
+                            </form>
+                        </div><!--6.subColumn-->
+                        
                     </div>
                 </div>
             </div>
