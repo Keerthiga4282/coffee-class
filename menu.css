@@ -74,6 +74,7 @@
     flex-direction: column;
     align-items: start;
     justify-content: center;
+    
 }
 
 /* background-color:gold; */
@@ -84,7 +85,7 @@
     color: var(--darkColor);
     font-weight: 800;
     line-height: 1.2;
-    font-size: 4rem;
+    font-size: 5rem;
 
 }
 
