@@ -199,7 +199,7 @@ button {
   font-size: 2.3rem;
   font-weight: 400;
   line-height: 0.7;
- 
+
   cursor: pointer;
   border: none;
   /* border-radius: 5rem; */
@@ -359,7 +359,7 @@ button:hover {
   color: var(--darkColor);
   font-weight: 800;
   line-height: 1;
- 
+
   padding: 0.8rem 0rem 1.5rem;
 }
 
@@ -471,7 +471,7 @@ button:hover {
   color: var(--darkColor);
   font-weight: 900;
   line-height: 1;
- padding: 0.8rem 0rem 1.5rem;
+  padding: 0.8rem 0rem 1.5rem;
 }
 
 .galleryBodytwo {
@@ -492,7 +492,7 @@ button:hover {
 
 /* Team code */
 .team {
-padding: 0rem 10rem;
+  padding: 0rem 10rem;
 }
 
 
@@ -586,28 +586,29 @@ padding: 0rem 10rem;
   margin-left: 1rem;
 
 }
-.contactBlockthree{
+
+.contactBlockthree {
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
 .contactBoxthree {
- width: 100%;
-  margin : 0rem auto;
+  width: 100%;
+  margin: 0rem auto;
   padding: 0.5rem;
   background-color: #fff;
   border: 1px solid black;
   box-shadow: 0rem 0.4rem 0.8rem rgba(0, 0, 0, 0.05);
   text-align: center;
   font-family: var(--ffPrimary);
- width: 100%;
- height: auto;
+  width: 100%;
+  height: auto;
 }
 
 
 .contactBoxthree h3 {
- margin-top: 0.7rem;
+  margin-top: 0.7rem;
   font-size: 3.6rem;
   font-weight: 500;
   line-height: 1;
@@ -639,14 +640,16 @@ padding: 0rem 10rem;
   outline: 3px solid rgb(152, 217, 255);
 }
 
-.button:focus{
-   outline: 3px solid rgb(152, 217, 255);
+.button:focus {
+  outline: 3px solid rgb(152, 217, 255);
 
 }
-.contactBoxthree button{
+
+.contactBoxthree button {
   margin-top: 1.7rem;
   margin-bottom: 1.7rem;
 }
+
 /* Contact code */
 
 /* Contact Icons code */
@@ -721,7 +724,7 @@ padding: 0rem 10rem;
   margin-top: 2rem;
   font-weight: 400;
   text-align: center;
-    
+
 }
 
 .contactIconBoxfive span {
@@ -736,23 +739,27 @@ padding: 0rem 10rem;
 
 /* for Responsive Target the ROW Code (display:grid) */
 
-.navBarBox #iconToggle{
+.navBarBox #iconToggle {
   cursor: pointer;
 }
-.navBarBox .hamburgerIcon{
+
+.navBarBox .hamburgerIcon {
   color: #002239;
   font-size: 2rem;
   border: 1.5px solid #002239;
-  padding:0.25rem 0.75rem 0.1rem ;
+  padding: 0.25rem 0.75rem 0.1rem;
   border-radius: 0.25rem;
   display: none;
 }
-.navBarBox #iconToggle{
+
+.navBarBox #iconToggle {
   display: none;
 }
-.navBarBox .hamburgerIcon{
+
+.navBarBox .hamburgerIcon {
   display: none;
 }
+
 /* Small devices (landscape phones, upto 576px and below) */
 /* @media (width <=576px) */
 @media (max-width: 576px) {
@@ -762,42 +769,50 @@ padding: 0rem 10rem;
   .grid-3,
   .grid-4 {
     grid-template-columns: 1fr;
-   display: grid;
+    display: grid;
   }
-.navBarBox .hamburgerIcon{
-  display: block;
-  position: absolute;
-  top: 4rem;
-  right: 8rem;
-  cursor: pointer;
 
-}
-.navLinks{
-  flex-direction: column;
-  display: none;
- 
+  .navBarBox .hamburgerIcon {
+    display: block;
+    position: absolute;
+    top: 4rem;
+    right: 8rem;
+    cursor: pointer;
+
+  }
+
+  .navLinks {
+    flex-direction: column;
+    display: none;
+
+  }
+
+  #iconToggle:checked~.navLinks {
+    display: flex;
+  }
+
+  .navLinks li {
+    padding: 2rem 0rem 0rem;
+  }
+
+  .heroSectionBoxone h1 {
+    font-size: 3.5rem;
+  }
+
+  .gallery {
+    padding: 2.5rem 1rem 0rem;
+  }
+
+  .team {
+    padding: 8rem;
+  }
+
+  .contactIconBoxfive {
+    width: 100%;
+
+  }
 }
 
-#iconToggle:checked ~ .navLinks{
-  display: flex;
-}
-.navLinks li{
-  padding: 2rem 0rem 0rem;
-}
-.heroSectionBoxone h1{
-  font-size: 3.5rem;
-}
-.gallery{
-  padding: 2.5rem 1rem 0rem;
-}
-.team{
-  padding: 8rem;
-}
-.contactIconBoxfive{
-  width: 100%;
-  
-}
-}
 /* Medium devices (tablets, upto 768px and above) */
 /* @media (width >=577px) and (width <=768px) */
 @media (min-width: 577px) and (max-width: 768px) {
@@ -809,81 +824,97 @@ padding: 0rem 10rem;
 @media (min-width: 769px) and (max-width: 992px) {
 
   /* write code here */
-    .grid-1,
+  .grid-1,
   .grid-2,
   .grid-3,
   .grid-4 {
     grid-template-columns: 1fr;
-   display: grid;
+    display: grid;
   }
-.navBarBox .hamburgerIcon{
-  display: block;
-  position: absolute;
-  top: 4rem;
-  right: 8rem;
-  cursor: pointer;
 
-}
-.navLinks{
-  flex-direction: column;
-  display: none;
-  margin-right: 0.8rem;
- 
+  .navBarBox .hamburgerIcon {
+    display: block;
+    position: absolute;
+    top: 4rem;
+    right: 8rem;
+    cursor: pointer;
+
+  }
+
+  .navLinks {
+    flex-direction: column;
+    display: none;
+    margin-right: 0.8rem;
+
+  }
+
+  #iconToggle:checked~.navLinks {
+    display: flex;
+  }
+
+  .navLinks li {
+    padding: 2rem 0rem 0rem;
+  }
+
+  .heroSectionBoxone h1 {
+    font-size: 3.5rem;
+  }
+
+  .gallery {
+    padding: 2rem 3rem 3rem;
+  }
+
+  .team {
+    padding: 0rem 11rem 1rem;
+  }
+
+  .contactIconBoxfive {
+    width: 100%;
+
+  }
+
+
+.menuBodyone {
+  padding: 0rem 4rem 0rem;
 }
 
-#iconToggle:checked ~ .navLinks{
-  display: flex;
-}
-.navLinks li{
-  padding: 2rem 0rem 0rem;
-}
-.heroSectionBoxone h1{
-  font-size: 3.5rem;
-}
-.gallery{
-  padding: 2rem 3rem 3rem;
-}
-.team{
-  padding: 0rem 11rem 1rem;
-}
-.contactIconBoxfive{
-  width: 100%;
-  
-}
-}
-.menuBodyone{
-  padding:0rem 4rem 0rem ;
-}
-.facilityBodytwo{
+.facilityBodytwo {
   display: grid;
   grid-template-columns: 1fr 1fr;
   padding: 0rem 3rem;
 }
-.popularMenu{
+
+.popularMenu {
   margin: 0rem 10rem;
 }
-.popularMenuBodytwo{
-   display: grid;
+
+.popularMenuBodytwo {
+  display: grid;
   grid-template-columns: 1fr 1fr;
 }
-.galleryBodytwo{
+
+.galleryBodytwo {
   display: grid;
   grid-template-columns: 1fr 1fr;
   padding: 0rem 1rem;
 }
-.teamBodytwo{
+
+.teamBodytwo {
   display: grid;
   grid-template-columns: 1fr 1fr;
   padding: 0rem 1rem;
 }
-.contactIconBodyone{
-   display: grid;
+
+.contactIconBodyone {
+  display: grid;
   grid-template-columns: 1fr 1fr;
   padding: 0rem 1rem;
 }
-.menuBlocktwo{
+
+.menuBlocktwo {
   width: 100%;
-}
+}}
+
 /* X-Large devices (large desktops, upto 1200px and above) */
 /* @media (width >=993px) and (width <=1200px) */
 @media (min-width: 993px) and (max-width: 1200px) {
